@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "SEMICONDUCTOR",
+  "nodes": [
+    {
+      "word": "SEMICONDUCTOR",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "COCONUTS",
+        "RIMED"
+      ]
+    },
+    {
+      "word": "COCONUTS",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "SCOUT",
+        "CON"
+      ]
+    },
+    {
+      "word": "RIMED",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "RID",
+        "ME"
+      ]
+    },
+    {
+      "word": "SCOUT",
+      "x": 80,
+      "y": 280,
+      "children": [
+        "CUT",
+        "SO"
+      ]
+    },
+    {
+      "word": "CON",
+      "locked": true,
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "RID",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "ME",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "CUT",
+      "locked": true,
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "SO",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

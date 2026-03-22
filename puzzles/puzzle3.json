@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "SUPPLEMENTARY",
+  "nodes": [
+    {
+      "word": "SUPPLEMENTARY",
+      "locked": true,
+      "x": 360,
+      "y": 40,
+      "children": [
+        "SUPERMEN",
+        "APTLY"
+      ]
+    },
+    {
+      "word": "SUPERMEN",
+      "locked": true,
+      "x": 160,
+      "y": 160,
+      "children": [
+        "MENUS",
+        "PER"
+      ]
+    },
+    {
+      "word": "APTLY",
+      "x": 720,
+      "y": 160,
+      "children": [
+        "PLY",
+        "AT"
+      ]
+    },
+    {
+      "word": "MENUS",
+      "x": 80,
+      "y": 280,
+      "children": [
+        "SUN",
+        "ME"
+      ]
+    },
+    {
+      "word": "PER",
+      "x": 360,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "PLY",
+      "locked": true,
+      "x": 680,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SUN",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "AT",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "ME",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

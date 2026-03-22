@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "SUPERSTITIONS",
+  "nodes": [
+    {
+      "word": "SUPERSTITIONS",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "POINTERS",
+        "SUITS"
+      ]
+    },
+    {
+      "word": "POINTERS",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "RIOTS",
+        "PEN"
+      ]
+    },
+    {
+      "word": "SUITS",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "SIT",
+        "US"
+      ]
+    },
+    {
+      "word": "RIOTS",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "ROT",
+        "IS"
+      ]
+    },
+    {
+      "word": "PEN",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SIT",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "US",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "ROT",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

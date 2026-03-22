@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "VALEDICTORIAN",
+  "nodes": [
+    {
+      "word": "VALEDICTORIAN",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "DOVETAIL",
+        "CAIRN"
+      ]
+    },
+    {
+      "word": "DOVETAIL",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "VITAE",
+        "OLD"
+      ]
+    },
+    {
+      "word": "CAIRN",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "ARC",
+        "IN"
+      ]
+    },
+    {
+      "word": "VITAE",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "VIE",
+        "AT"
+      ]
+    },
+    {
+      "word": "OLD",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "ARC",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IN",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "AT",
+      "x": 240,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "VIE",
+      "x": 40,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "SKATEBOARDING",
+  "nodes": [
+    {
+      "word": "SKATEBOARDING",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "BETAKING",
+        "ROADS"
+      ]
+    },
+    {
+      "word": "BETAKING",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "BEGAN",
+        "KIT"
+      ]
+    },
+    {
+      "word": "ROADS",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "SAD",
+        "OR"
+      ]
+    },
+    {
+      "word": "BEGAN",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "NAG",
+        "BE"
+      ]
+    },
+    {
+      "word": "KIT",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SAD",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "OR",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "NAG",
+      "locked": true,
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "BE",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

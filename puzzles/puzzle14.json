@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "THEATRICALITY",
+  "nodes": [
+    {
+      "word": "THEATRICALITY",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "CHATTIER",
+        "LAITY"
+      ]
+    },
+    {
+      "word": "CHATTIER",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "ETHIC",
+        "ART"
+      ]
+    },
+    {
+      "word": "LAITY",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "LAY",
+        "IT"
+      ]
+    },
+    {
+      "word": "ETHIC",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "TIC",
+        "HE"
+      ]
+    },
+    {
+      "word": "ART",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "LAY",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IT",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "TIC",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "HE",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

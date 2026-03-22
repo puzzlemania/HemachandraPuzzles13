@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "RESUSCITATION",
+  "nodes": [
+    {
+      "word": "RESUSCITATION",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "TRACTION",
+        "ISSUE"
+      ]
+    },
+    {
+      "word": "TRACTION",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "TONIC",
+        "ART"
+      ]
+    },
+    {
+      "word": "ISSUE",
+      "x": 720,
+      "y": 160,
+      "children": [
+        "USE",
+        "IS"
+      ]
+    },
+    {
+      "word": "TONIC",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "COT",
+        "IN"
+      ]
+    },
+    {
+      "word": "ART",
+      "locked": true,
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "USE",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "COT",
+      "locked": true,
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "IN",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

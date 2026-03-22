@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "REVOLUTIONIST",
+  "nodes": [
+    {
+      "word": "REVOLUTIONIST",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "OVERTOIL",
+        "SUINT"
+      ]
+    },
+    {
+      "word": "OVERTOIL",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "OVERT",
+        "OIL"
+      ]
+    },
+    {
+      "word": "SUINT",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "SUN",
+        "IT"
+      ]
+    },
+    {
+      "word": "OVERT",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "VET",
+        "OR"
+      ]
+    },
+    {
+      "word": "OIL",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SUN",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IT",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "VET",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "OR",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

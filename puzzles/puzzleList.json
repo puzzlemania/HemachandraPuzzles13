@@ -1,0 +1,92 @@
+{
+  "puzzles": [
+    {
+      "name": "MODERNISATION",
+      "file": "puzzle1.json"
+    },
+    {
+      "name": "NONDEMOCRATIC",
+      "file": "puzzle2.json"
+    },
+    {
+      "name": "SUPPLEMENTARY",
+      "file": "puzzle3.json"
+    },
+    {
+      "name": "FORMIDABILITY",
+      "file": "puzzle4.json"
+    },
+    {
+      "name": "RESUSCITATION",
+      "file": "puzzle5.json"
+    },
+    {
+      "name": "REVALIDATIONS",
+      "file": "puzzle6.json"
+    },
+    {
+      "name": "REVOLUTIONIST",
+      "file": "puzzle7.json"
+    },
+    {
+      "name": "UNSERVICEABLE",
+      "file": "puzzle8.json"
+    },
+    {
+      "name": "SKATEBOARDING",
+      "file": "puzzle9.json"
+    },
+    {
+      "name": "SPIRITUALNESS",
+      "file": "puzzle10.json"
+    },
+    {
+      "name": "STRANGULATION",
+      "file": "puzzle11.json"
+    },
+    {
+      "name": "SUPERSTITIONS",
+      "file": "puzzle12.json"
+    },
+    {
+      "name": "UNPREDICTABLE",
+      "file": "puzzle13.json"
+    },
+    {
+      "name": "THEATRICALITY",
+      "file": "puzzle14.json"
+    },
+    {
+      "name": "VALEDICTORIAN",
+      "file": "puzzle15.json"
+    },
+    {
+      "name": "URBANISATIONS",
+      "file": "puzzle16.json"
+    },
+    {
+      "name": "UNSERVICEABLE",
+      "file": "puzzle17.json"
+    },
+    {
+      "name": "SEMICONDUCTOR",
+      "file": "puzzle18.json"
+    },
+    {
+      "name": "UNSENTIMENTAL",
+      "file": "puzzle19.json"
+    },
+    {
+      "name": "UNPROBLEMATIC",
+      "file": "puzzle20.json"
+    },
+    {
+      "name": "SUPERSTITIONS",
+      "file": "puzzle21.json"
+    },
+    {
+      "name": "UNPREDICTABLE",
+      "file": "puzzle22.json"
+    }
+  ]
+}

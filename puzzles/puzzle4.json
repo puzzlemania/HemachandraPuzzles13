@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "FORMIDABILITY",
+  "nodes": [
+    {
+      "word": "FORMIDABILITY",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "MORALITY",
+        "BIFID"
+      ]
+    },
+    {
+      "word": "MORALITY",
+      "x": 200,
+      "y": 160,
+      "children": [
+        "MAYOR",
+        "LIT"
+      ]
+    },
+    {
+      "word": "BIFID",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "BID",
+        "IF"
+      ]
+    },
+    {
+      "word": "MAYOR",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "OAR",
+        "MY"
+      ]
+    },
+    {
+      "word": "LIT",
+      "x": 440,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "BID",
+      "x": 680,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "OAR",
+      "locked": true,
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "IF",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "MY",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

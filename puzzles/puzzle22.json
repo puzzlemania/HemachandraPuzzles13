@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "UNPREDICTABLE",
+  "nodes": [
+    {
+      "word": "UNPREDICTABLE",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "PANICLED",
+        "BRUTE"
+      ]
+    },
+    {
+      "word": "PANICLED",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "PINED",
+        "LAC"
+      ]
+    },
+    {
+      "word": "BRUTE",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "RUT",
+        "BE"
+      ]
+    },
+    {
+      "word": "PINED",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "PED",
+        "IN"
+      ]
+    },
+    {
+      "word": "LAC",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "RUT",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "BE",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IN",
+      "x": 240,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "PED",
+      "x": 40,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

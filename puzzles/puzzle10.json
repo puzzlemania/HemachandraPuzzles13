@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "SPIRITUALNESS",
+  "nodes": [
+    {
+      "word": "SPIRITUALNESS",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "PILASTER",
+        "SINUS"
+      ]
+    },
+    {
+      "word": "PILASTER",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "LEAST",
+        "RIP"
+      ]
+    },
+    {
+      "word": "SINUS",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "SUN",
+        "IS"
+      ]
+    },
+    {
+      "word": "LEAST",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "LET",
+        "AS"
+      ]
+    },
+    {
+      "word": "RIP",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SUN",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "LET",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "AS",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

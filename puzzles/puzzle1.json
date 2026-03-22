@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "MODERNISATION",
+  "nodes": [
+    {
+      "word": "MODERNISATION",
+      "locked": true,
+      "x": 360,
+      "y": 40,
+      "children": [
+        "SAINTDOM",
+        "IRONE"
+      ]
+    },
+    {
+      "word": "SAINTDOM",
+      "locked": true,
+      "x": 200,
+      "y": 120,
+      "children": [
+        "MAINS",
+        "DOT"
+      ]
+    },
+    {
+      "word": "IRONE",
+      "x": 720,
+      "y": 120,
+      "children": [
+        "IRE",
+        "ON"
+      ]
+    },
+    {
+      "word": "MAINS",
+      "x": 160,
+      "y": 200,
+      "children": [
+        "MAN",
+        "IS"
+      ]
+    },
+    {
+      "word": "DOT",
+      "x": 440,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "IRE",
+      "locked": true,
+      "x": 640,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "ON",
+      "x": 880,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 320,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "MAN",
+      "locked": true,
+      "x": 120,
+      "y": 280,
+      "children": []
+    }
+  ]
+}

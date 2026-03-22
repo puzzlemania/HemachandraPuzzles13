@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "URBANISATIONS",
+  "nodes": [
+    {
+      "word": "URBANISATIONS",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "RAINOUTS",
+        "BASIN"
+      ]
+    },
+    {
+      "word": "RAINOUTS",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "SNOUT",
+        "AIR"
+      ]
+    },
+    {
+      "word": "BASIN",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "BIN",
+        "AS"
+      ]
+    },
+    {
+      "word": "SNOUT",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "NUT",
+        "SO"
+      ]
+    },
+    {
+      "word": "AIR",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "BIN",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "AS",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "SO",
+      "x": 240,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "NUT",
+      "x": 40,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "STRANGULATION",
+  "nodes": [
+    {
+      "word": "STRANGULATION",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "ANTIRUST",
+        "ALONG"
+      ]
+    },
+    {
+      "word": "ANTIRUST",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "LEAST",
+        "RIP"
+      ]
+    },
+    {
+      "word": "ALONG",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "LOG",
+        "AN"
+      ]
+    },
+    {
+      "word": "LEAST",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "LET",
+        "AS"
+      ]
+    },
+    {
+      "word": "RIP",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "LOG",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "AN",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "LET",
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "AS",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

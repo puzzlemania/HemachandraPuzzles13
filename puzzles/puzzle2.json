@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "NONDEMOCRATIC",
+  "nodes": [
+    {
+      "word": "NONDEMOCRATIC",
+      "locked": true,
+      "x": 360,
+      "y": 40,
+      "children": [
+        "NARCOTIC",
+        "DEMON"
+      ]
+    },
+    {
+      "word": "NARCOTIC",
+      "locked": true,
+      "x": 200,
+      "y": 120,
+      "children": [
+        "TONIC",
+        "CAR"
+      ]
+    },
+    {
+      "word": "DEMON",
+      "x": 720,
+      "y": 120,
+      "children": [
+        "MEN",
+        "DO"
+      ]
+    },
+    {
+      "word": "TONIC",
+      "x": 160,
+      "y": 200,
+      "children": [
+        "COT",
+        "IN"
+      ]
+    },
+    {
+      "word": "CAR",
+      "x": 440,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "MEN",
+      "locked": true,
+      "x": 640,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "DO",
+      "x": 880,
+      "y": 200,
+      "children": []
+    },
+    {
+      "word": "IN",
+      "x": 320,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "COT",
+      "locked": true,
+      "x": 120,
+      "y": 280,
+      "children": []
+    }
+  ]
+}

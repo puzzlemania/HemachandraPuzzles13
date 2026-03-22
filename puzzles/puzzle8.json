@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "UNSERVICEABLE",
+  "nodes": [
+    {
+      "word": "UNSERVICEABLE",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "UNIVERSE",
+        "CABLE"
+      ]
+    },
+    {
+      "word": "UNIVERSE",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "RUINS",
+        "EVE"
+      ]
+    },
+    {
+      "word": "CABLE",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "LAC",
+        "BE"
+      ]
+    },
+    {
+      "word": "RUINS",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "RUN",
+        "IS"
+      ]
+    },
+    {
+      "word": "EVE",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "LAC",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "BE",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 240,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "RUN",
+      "x": 40,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

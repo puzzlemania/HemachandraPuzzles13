@@ -1,0 +1,76 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "REVALIDATIONS",
+  "nodes": [
+    {
+      "word": "REVALIDATIONS",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "DOVETAIL",
+        "RAINS"
+      ]
+    },
+    {
+      "word": "DOVETAIL",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "VITAE",
+        "OLD"
+      ]
+    },
+    {
+      "word": "RAINS",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "RAN",
+        "IS"
+      ]
+    },
+    {
+      "word": "VITAE",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "VIE",
+        "AT"
+      ]
+    },
+    {
+      "word": "OLD",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "RAN",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IS",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "VIE",
+      "locked": true,
+      "x": 40,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "AT",
+      "x": 240,
+      "y": 400,
+      "children": []
+    }
+  ]
+}

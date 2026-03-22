@@ -1,0 +1,75 @@
+{
+  "puzzleId": "puzzle_001",
+  "root": "UNPROBLEMATIC",
+  "nodes": [
+    {
+      "word": "UNPROBLEMATIC",
+      "locked": true,
+      "x": 320,
+      "y": 40,
+      "children": [
+        "PLATONIC",
+        "BRUME"
+      ]
+    },
+    {
+      "word": "PLATONIC",
+      "x": 160,
+      "y": 160,
+      "children": [
+        "PILOT",
+        "CAN"
+      ]
+    },
+    {
+      "word": "BRUME",
+      "locked": true,
+      "x": 720,
+      "y": 160,
+      "children": [
+        "RUB",
+        "ME"
+      ]
+    },
+    {
+      "word": "PILOT",
+      "locked": true,
+      "x": 80,
+      "y": 280,
+      "children": [
+        "LOP",
+        "IT"
+      ]
+    },
+    {
+      "word": "CAN",
+      "x": 400,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "RUB",
+      "x": 640,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "ME",
+      "x": 880,
+      "y": 280,
+      "children": []
+    },
+    {
+      "word": "IT",
+      "x": 240,
+      "y": 400,
+      "children": []
+    },
+    {
+      "word": "LOP",
+      "x": 40,
+      "y": 400,
+      "children": []
+    }
+  ]
+}
